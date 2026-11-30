@@ -121,5 +121,63 @@ def main():
     print(f"OK: {len(troca)} baixadas | falhas: {len(falhas)}")
 
 
+# ---------------------------------------------------------------- fotos da loja -> 1000x1000
+def fotos_quadradas_da_loja():
+    """Se existir planilha/nuvem.json ({prefixo: caminho do produto na loja}), baixa as fotos
+    de cada produto em paneza.com.br e salva 1000x1000, fundo branco, calcado centralizado."""
+    arq = Path("planilha/nuvem.json")
+    if not arq.exists():
+        return
+    import json, subprocess, io
+    try:
+        from PIL import Image, ImageChops
+    except ImportError:
+        subprocess.check_call([sys.executable, "-m", "pip", "install", "-q", "pillow"])
+        from PIL import Image, ImageChops
+    mapa = json.loads(arq.read_text(encoding="utf-8"))
+    saida = {}
+    for pref, caminho in mapa.items():
+        html = requests.get("https://paneza.com.br" + caminho, headers=HEADERS, timeout=40).text
+        vistos, urls = set(), []
+        for m in re.finditer(r'data-zoom-url="([^"]+)"', html):
+            u = m.group(1)
+            u = "https:" + u if u.startswith("//") else u
+            chave = u.rsplit("/", 1)[-1].split("-")[0]
+            if chave not in vistos:
+                vistos.add(chave)
+                urls.append(u)
+        pasta = PASTA_IMG / "nuvem" / limpar(pref)
+        pasta.mkdir(parents=True, exist_ok=True)
+        links = []
+        for n, u in enumerate(urls, 1):
+            try:
+                img = Image.open(io.BytesIO(requests.get(u, headers=HEADERS, timeout=40).content))
+                if img.mode in ("RGBA", "LA", "P"):
+                    img = img.convert("RGBA")
+                    fundo = Image.new("RGBA", img.size, (255, 255, 255, 255))
+                    fundo.alpha_composite(img)
+                    img = fundo
+                img = img.convert("RGB")
+                # recorta a borda branca em volta do calcado
+                cinza = img.convert("L").point(lambda v: 255 if v < 245 else 0)
+                caixa = cinza.getbbox()
+                if caixa:
+                    img = img.crop(caixa)
+                # cabe em 900x900 e centraliza num quadro branco 1000x1000
+                img.thumbnail((900, 900), Image.LANCZOS)
+                quadro = Image.new("RGB", (1000, 1000), (255, 255, 255))
+                quadro.paste(img, ((1000 - img.width) // 2, (1000 - img.height) // 2))
+                destino = pasta / f"{n:02d}.jpg"
+                quadro.save(destino, "JPEG", quality=92)
+                links.append(BASE + destino.as_posix())
+            except Exception as e:  # noqa: BLE001
+                print(f"  {pref}: falhou uma foto ({e})")
+        saida[pref] = links
+        print(f"  {pref}: {len(links)} fotos 1000x1000")
+    PASTA_SAIDA.mkdir(exist_ok=True)
+    (PASTA_SAIDA / "nuvem_links.json").write_text(json.dumps(saida, indent=1), encoding="utf-8")
+
+
 if __name__ == "__main__":
     main()
+    fotos_quadradas_da_loja()
