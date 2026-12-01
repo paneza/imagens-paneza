@@ -136,9 +136,23 @@ def fotos_quadradas_da_loja():
         from PIL import Image, ImageChops
     mapa = json.loads(arq.read_text(encoding="utf-8"))
     saida = {}
+    antigo = {}
+    arq_saida = PASTA_SAIDA / "nuvem_links.json"
+    if arq_saida.exists():
+        antigo = json.loads(arq_saida.read_text(encoding="utf-8"))
     for pref, caminho in mapa.items():
-        html = requests.get("https://paneza.com.br" + caminho, headers=HEADERS, timeout=40).text
-        vistos, urls = set(), []
+        if pref in antigo and antigo[pref]:
+            saida[pref] = antigo[pref]  # ja feito antes
+            continue
+        if isinstance(caminho, list):  # lista de links diretos de imagem
+            urls = caminho
+            html = ""
+        else:
+            html = requests.get("https://paneza.com.br" + caminho, headers=HEADERS, timeout=40).text
+            urls = None
+        vistos = set()
+        if urls is None:
+            urls = []
         for m in re.finditer(r'data-zoom-url="([^"]+)"', html):
             u = m.group(1)
             u = "https:" + u if u.startswith("//") else u
@@ -174,6 +188,8 @@ def fotos_quadradas_da_loja():
                 print(f"  {pref}: falhou uma foto ({e})")
         saida[pref] = links
         print(f"  {pref}: {len(links)} fotos 1000x1000")
+    for k, v in antigo.items():
+        saida.setdefault(k, v)
     PASTA_SAIDA.mkdir(exist_ok=True)
     (PASTA_SAIDA / "nuvem_links.json").write_text(json.dumps(saida, indent=1), encoding="utf-8")
 

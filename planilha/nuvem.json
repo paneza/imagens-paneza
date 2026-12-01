@@ -1,17 +1,143 @@
 {
- "5043PRL": "/produtos/sandalia-papete-feminina-modare-ultraconforto-eva-fivelas-preta-1fzh9/",
- "5154PRE": "/produtos/sandalia-feminina-modare-salto-medio-bloco-confortavel-preto-liso-7rjpb/",
- "5145MOC": "/produtos/sandalia-feminina-vizzano-salto-bloco-tira-tornozelo-mocca-elegante-1m0ak/",
- "5132AVL": "/produtos/tenis-slip-on-modare-ultraconforto-linho-casual-avela-jtejh/",
- "5128PRE": "/produtos/sapato-feminino-beira-rio-salto-grosso-bico-fino-preto-zyqoc/",
- "5127PRE": "/produtos/sapato-scarpin-beira-rio-salto-bloco-baixo-bico-fino-preto-1tp7o/",
- "5069OFW": "/produtos/tenis-infantil-masculino-molekinho-casual-confortavel-cadarco-y4xw0/",
- "5068CML": "/produtos/sapato-feminino-vizzano-scarpin-salto-alto-bico-fino-camel-7oq8q/",
- "4958PRA": "/produtos/sandalia-beira-rio-salto-baixo-grosso-tira-conforto-prateada-1u5ic/",
- "4958TRC": "/produtos/sandalia-beira-rio-salto-baixo-grosso-tira-conforto-terracota-lpkdc/",
- "4958CRE": "/produtos/sandalia-beira-rio-salto-baixo-grosso-tira-conforto-creme-m32xs/",
- "4958MRM": "/produtos/sandalia-beira-rio-salto-baixo-grosso-tira-conforto-marrom-ki953/",
- "5011OFW": "/produtos/sandalia-infantil-molekinha-salto-baixo-tiras-flor-off-white-12zqf/",
- "4974AVL": "/produtos/sandalia-infantil-molekinha-meninas-pingente-coracao-avela-jelmf/",
- "4974PRE": "/produtos/sandalia-infantil-molekinha-meninas-pingente-coracao-preto-3ckao/"
+ "5136BEG": "/produtos/sapato-scarpin-feminino-modare-salto-bloco-confortavel-bege-30l2t/",
+ "5137OFW": "/produtos/sandalia-feminina-modare-salto-bloco-off-white-dourada-confortavel-fid7s/",
+ "5137CAU": "/produtos/sandalia-feminina-modare-salto-bloco-cacau-dourada-confortavel-13hy4/",
+ "5161PRE": "/produtos/sapato-boneca-feminino-modare-salto-bloco-confortavel-preto-is3yw/",
+ "5161OFW": "/produtos/sapato-scarpin-boneca-feminino-modare-salto-bloco-confortavel-off-white-1kbma/",
+ "5161AVL": "/produtos/sapato-scarpin-boneca-feminino-modare-salto-bloco-confortavel-avela-11s8t/",
+ "5143PRE": "/produtos/tenis-feminino-modare-ultraconforto-casual-detalhes-dourados-mj9s5/",
+ "5143AVL": "/produtos/tenis-feminino-modare-ultraconforto-casual-detalhes-dourados-ok4fl/",
+ "5134PRE": "/produtos/sandalia-rasteira-feminina-vizzano-tiras-coliseu-brilho-fivela-preto-1hufd/",
+ "5134AVL": "/produtos/sandalia-rasteira-feminina-vizzano-tiras-coliseu-brilho-fivela-avela-8yyt8/",
+ "5132PRE": "/produtos/sapatilha-feminina-moleca-verniz-fresh-bico-redondo-confortavel-preto-rduea/",
+ "5132OFW": "/produtos/sapatilha-feminina-moleca-verniz-fresh-bico-redondo-confortavel-off-white-11ml6/",
+ "5132NUD": "/produtos/sapatilha-feminina-moleca-verniz-fresh-bico-redondo-confortavel-nude-a9im6/",
+ "5126PRE": "/produtos/sandalia-tamanco-feminino-moleca-flatform-chinelo-brilho-preto-1izx5/",
+ "5125PRE": "/produtos/tamanco-sandalia-feminino-moleca-tiras-larga-flatform-preto-ohzjc/",
+ "5125OFW": "/produtos/tamanco-sandalia-feminino-moleca-tiras-larga-flatform-off-white-18oez/",
+ "5111PRE": "/produtos/tenis-feminina-slip-on-casual-modare-ultraconforto-preto-1cdm9/",
+ "5111AVL": "/produtos/tenis-feminina-slip-on-casual-modare-ultraconforto-avela-12510/",
+ "5109PRE": "/produtos/sandalia-feminina-modare-rasteira-conforto-minimalista-preto-1iif5/",
+ "5109CML": "/produtos/sandalia-feminina-modare-rasteira-conforto-minimalista-camel-usmyx/",
+ "5100OFW": "/produtos/snadalia-feminina-slingback-beira-rio-conforto-bico-fino-12r3p/",
+ "5098PRE": "/produtos/tamanco-feminino-moleca-papete-slide-conforto-salto-preto-15uvr/",
+ "5098OFW": "/produtos/tamanco-feminino-moleca-papete-slide-conforto-salto-off-white-1lope/",
+ "5098CHO": "/produtos/tamanco-feminino-moleca-papete-slide-conforto-salto-chocolate-5rehy/",
+ "5094PRE": "/produtos/sapato-infantil-menino-molekinho-velcro-casual-antiderrapante-preto-1r8jm/",
+ "5094OFW": "/produtos/sapato-infantil-menino-molekinho-velcro-casual-antiderrapante-off-white-1xy6s/",
+ "5094CFE": "/produtos/sapato-infantil-menino-molekinho-velcro-casual-antiderrapante-1vj6z/",
+ "5087PRE": "/produtos/sandalia-feminina-beira-rio-tiras-transpassadas-confortavel-preto-8wkty/",
+ "5087CML": "/produtos/sandalia-feminina-beira-rio-tiras-transpassadas-confortavel-camel-v9dp3/",
+ "5085PRE": "/produtos/sapato-feminino-beira-rio-salto-medio-confortavel-elegante-preto-1pc7b/",
+ "5085NUD": "/produtos/sapato-feminino-beira-rio-salto-medio-confortavel-elegante-nude-1uknh/",
+ "5081RSA": "/produtos/sandalia-feminina-beira-rio-rasteira-tiras-metalizadas-4gjhw/",
+ "5081PRE": "/produtos/sandalia-feminina-beira-rio-rasteira-tiras-metalizadas-6mbgy/",
+ "5072PRE": "/produtos/sandalia-feminina-rasteira-minimalista-gaspea-beira-rio-9jvbx/",
+ "5072OFW": "/produtos/sandalia-feminina-rasteira-minimalista-beira-rio-cuizb/",
+ "5072CHO": "/produtos/sandalia-feminina-rasteira-minimalista-gaspea-beira-rio-ls2na/",
+ "5071OFW": "/produtos/tamanco-salto-bloco-casual-fivela-dourada-feminino-beira-rio-zqwm2/",
+ "5071CCU": "/produtos/tamanco-salto-bloco-casual-fivela-dourada-feminino-beira-rio-cacau-1vzf8/",
+ "5070PRE": "/produtos/tenis-infantil-molekinho-slip-on-confortavel-calce-facil-1g0vc/",
+ "5070CNZ": "/produtos/tenis-infantil-molekinho-slip-on-confortavel-calce-facil-czqpx/",
+ "5068PRE": "/produtos/sapato-feminino-vizzano-scarpin-salto-alto-bico-fino-preto-o1xa3/",
+ "5067PRE": "/produtos/chinelo-nuvem-infantil-meninos-molekinho-slide-preto-1b772/",
+ "5067AZM": "/produtos/chinelo-nuvem-infantil-meninos-molekinho-slide-azul-marinho-rlzlf/",
+ "5065AVL": "/produtos/sandalia-plataforma-infantil-meninas-molekinha-strass-avela-1c52k/",
+ "5065BRA": "/produtos/sandalia-plataforma-infantil-meninas-molekinha-strass-branco-1wo61/",
+ "5064DOU": "/produtos/sandalia-infantil-feminina-molekinha-strass-metalizada-com-fivela-hpvtm/",
+ "5064BRA": "/produtos/sandalia-infantil-feminina-molekinha-strass-metalizada-com-fivela-166td/",
+ "5063PRE": "/produtos/sandalia-infantil-papete-menina-molekinha-eva-leve-e-conforto-a5wis/",
+ "5063BRA": "/produtos/sandalia-infantil-papete-menina-molekinha-eva-leve-e-conforto-1leyc/",
+ "5063RSA": "/produtos/sandalia-infantil-papete-menina-molekinha-eva-leve-e-conforto-1nm29/",
+ "5062AVL": "/produtos/tenis-infantil-meninas-molekinha-casual-sola-alta-avela-1qqrj/",
+ "5062BRA": "/produtos/tenis-infantil-meninas-molekinha-casual-sola-alta-branco-1369y/",
+ "5061BRA": "/produtos/sandalia-infantil-meninas-molekinha-metalizada-branco-1b88l/",
+ "5061PRE": "/produtos/sandalia-infantil-meninas-molekinha-metalizada-preto-1iphl/",
+ "5060OFW": "/produtos/tenis-infantil-meninas-molekinha-casual-off-white-com-avela-1vhfs/",
+ "5060BRA": "/produtos/tenis-infantil-meninas-molekinha-casual-off-white-1340j/",
+ "5059BEG": "/produtos/tenis-infantil-meninos-molekinho-casual-areia-1g3z7/",
+ "5059PRE": "/produtos/tenis-infantil-masculino-molekinho-casual-preto-13go3/",
+ "5055PRE": "/produtos/tenis-infantil-meninas-molekinha-casual-plataforma-pins-preto-ammv3/",
+ "5055BRA": "/produtos/tenis-infantil-meninas-molekinha-casual-plataforma-pins-branco-e1hc6/",
+ "5055RSA": "/produtos/tenis-infantil-meninas-molekinha-casual-plataforma-pins-rosa-1wqvo/",
+ "5054PRE": "/produtos/tenis-modare-ultraconforto-ultralift-plus-sola-alta-esportivo-preto-cdi2e/",
+ "5054CHO": "/produtos/tenis-modare-ultraconforto-ultralift-plus-sola-alta-esportivo-marrom-ldikq/",
+ "5054RSA": "/produtos/tenis-modare-ultraconforto-ultralift-plus-sola-alta-esportivo-rosa-bj8bi/",
+ "5054CML": "/produtos/tenis-modare-ultraconforto-ultralift-plus-sola-alta-esportivo-caramelo-19398/",
+ "5051PRE": "/produtos/bota-over-the-knee-vizzano-feminina-cano-longo-fivela-preta-10ojv/",
+ "5051CFE": "/produtos/bota-over-the-knee-vizzano-feminina-cano-longo-fivela-cafe-1l3re/",
+ "5044PRE": "/produtos/bota-beira-rio-salto-bloco-baixo-cano-curto-macia-preta-dyb7j/",
+ "5044CFE": "/produtos/bota-beira-rio-salto-bloco-baixo-cano-curto-macia-cafe-12v6t/",
+ "5043OFW": "/produtos/sandalia-papete-feminina-modare-ultraconforto-eva-fivelas-branca-1yj61/",
+ "5043JEA": "/produtos/sandalia-papete-feminina-modare-ultraconforto-eva-fivelas-jeans-xl207/",
+ "5042CHO": "/produtos/sapato-scarpin-slingback-vizzano-salto-bloco-bico-fino-chocolate-1jcao/",
+ "5042PRE": "/produtos/sapato-scarpin-slingback-vizzano-salto-bloco-bico-fino-preto-1iqfj/",
+ "5042BEG": "/produtos/sapato-scarpin-slingback-vizzano-salto-bloco-bico-fino-bege-1hc8i/",
+ "5042CML": "/produtos/sapato-scarpin-slingback-vizzano-salto-bloco-bico-fino-camel-1ka64/",
+ "5041PRE": "/produtos/sandalia-feminina-modare-salto-bloco-tira-dedo-fivela-preta-l3cto/",
+ "5041OFW": "/produtos/sandalia-feminina-modare-salto-bloco-tira-dedo-fivela-branca-1tg8q/",
+ "5041NUD": "/produtos/sandalia-feminina-modare-salto-bloco-tira-dedo-fivela-nude-7rvrv/",
+ "5041CFE": "/produtos/sandalia-feminina-modare-salto-bloco-tira-dedo-fivela-cafe-1kbis/",
+ "5038PRE": "/produtos/sandalia-vizzano-salto-bloco-medio-tiras-confortavel-preta-5pg33/",
+ "5034CFE": "/produtos/sandalia-vizzano-salto-alto-bloco-geometrico-tira-cacau-1xm8x/",
+ "5034PRE": "/produtos/sandalia-vizzano-salto-alto-bloco-geometrico-tira-preta-18id9/",
+ "5034OFW": "/produtos/sandalia-vizzano-salto-alto-bloco-geometrico-tira-branca-gx8fc/",
+ "5033OFW": "/produtos/tenis-casual-bebe-menina-molekinha-glitter-dourado-branco-off-xf1je/",
+ "5032OFW": "/produtos/bota-infantil-menina-molekinha-casual-inverno-estilosa-off-white-ru21r/",
+ "5032PRE": "/produtos/bota-infantil-menina-molekinha-casual-inverno-estilosa-preta-1qthu/",
+ "5031PRE": "/produtos/sapatilha-infantil-bebe-molekinha-boneca-verniz-preta-mub23/",
+ "5031BRA": "/produtos/sapatilha-infantil-bebe-molekinha-boneca-verniz-branca-1bkfw/",
+ "5031RSA": "/produtos/sapatilha-infantil-bebe-molekinha-boneca-verniz-rosa-4z67y/",
+ "5029OFW": "/produtos/bota-bebe-infantil-molekinha-com-pelinho-inverno-branco-off-white-nq78g/",
+ "5029PRE": "/produtos/bota-bebe-infantil-molekinha-com-pelinho-inverno-preta-evxx6/",
+ "5028AVL": "/produtos/tenis-jogging-beira-rio-chunky-detalhe-metalizado-branco-e-avela-1uf80/",
+ "5028PRE": "/produtos/tenis-jogging-beira-rio-chunky-detalhe-metalizado-preto-1rskr/",
+ "5028BRA": "/produtos/tenis-jogging-beira-rio-chunky-detalhe-metalizado-branco-1mx3q/",
+ "5023OFW": "/produtos/sandalia-feminina-beira-rio-tiras-finas-salto-bloco-off-white-3i0j8/",
+ "5023CRM": "/produtos/sandalia-feminina-beira-rio-tiras-finas-salto-bloco-camel-1ikkg/",
+ "5126OFW": [
+  "https://raw.githubusercontent.com/paneza/imagens-paneza/main/imagens/5126KIT/br-11134207-820lk-mujnt5owtfk09b.jpg"
+ ],
+ "5066AVL": [
+  "https://raw.githubusercontent.com/paneza/imagens-paneza/main/imagens/5066KIT/br-11134207-820m5-mukz7odth43med.jpg"
+ ],
+ "5066PRE": [
+  "https://raw.githubusercontent.com/paneza/imagens-paneza/main/imagens/5066KIT/br-11134207-820lf-mukz7odtfpj67a.jpg"
+ ],
+ "5066BRA": [
+  "https://raw.githubusercontent.com/paneza/imagens-paneza/main/imagens/5066KIT/br-11134207-820m7-mukzr2xoyyo2f1.jpg"
+ ],
+ "5061RSA": [
+  "https://raw.githubusercontent.com/paneza/imagens-paneza/main/imagens/5061KIT/br-11134207-820lk-mukyb9g2h3wje6.jpg"
+ ],
+ "5053PRE": [
+  "https://raw.githubusercontent.com/paneza/imagens-paneza/main/imagens/5053KIT/sg-11134201-8258g-mr62bmypy8e85e.jpg"
+ ],
+ "5053CFE": [
+  "https://raw.githubusercontent.com/paneza/imagens-paneza/main/imagens/5053KIT/br-11134207-820lp-murwum05thqb42.jpg"
+ ],
+ "5047CFE": [
+  "https://raw.githubusercontent.com/paneza/imagens-paneza/main/imagens/5047CFE/sg-11134201-82580-mqmd153sjj7kb7.jpg"
+ ],
+ "5043CHO": [
+  "https://raw.githubusercontent.com/paneza/imagens-paneza/main/imagens/5043KIT/br-11134207-820ld-mukoj0ugl0xv05.jpg"
+ ],
+ "5043PRE": [
+  "https://raw.githubusercontent.com/paneza/imagens-paneza/main/imagens/5043KIT/br-11134207-820mf-mukoj0ugmfibbf.jpg"
+ ],
+ "5043NUD": [
+  "https://raw.githubusercontent.com/paneza/imagens-paneza/main/imagens/5043KIT/br-11134207-820lx-mukowysrxo8xbd.jpg"
+ ],
+ "5038OFW": [
+  "https://raw.githubusercontent.com/paneza/imagens-paneza/main/imagens/5038KIT/br-11134207-820lu-mukpg6phmcxue3.jpg"
+ ],
+ "5038RSA": [
+  "https://raw.githubusercontent.com/paneza/imagens-paneza/main/imagens/5038KIT/br-11134207-820lu-mukpg6php62q66.jpg"
+ ],
+ "5038CHO": [
+  "https://raw.githubusercontent.com/paneza/imagens-paneza/main/imagens/5038KIT/br-11134207-820m8-mukpg6phqkn6b7.jpg"
+ ],
+ "5033BRA": [
+  "https://raw.githubusercontent.com/paneza/imagens-paneza/main/imagens/5033KIT/sg-11134201-8259t-mqkrewpf9wjzf1.jpg"
+ ]
 }
